@@ -1,4 +1,6 @@
 import com.javarush.engine.cell.*;
+//comments
+
 
 public class Game2048 extends Game {
     private static final int SIDE = 4;
